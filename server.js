@@ -9,7 +9,8 @@ app.get("/", (req, res) => {
 });
 app.get("/health", (req, res) => {
     res.json({
-        status: "OK"
+        status: "OK",
+        timestamp: new Date().toISOString()
     });
 });
 app.listen(5000, () => {
